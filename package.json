@@ -1,0 +1,13 @@
+{
+  "name": "my-cloudflare-page",
+  "version": "1.0.0",
+  "description": "A static site deployed on Cloudflare Pages.",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler pages dev .",
+    "deploy": "wrangler pages deploy . --project-name=my-cloudflare-page"
+  },
+  "devDependencies": {
+    "wrangler": "^3"
+  }
+}
